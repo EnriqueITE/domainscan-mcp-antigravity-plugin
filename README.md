@@ -1,10 +1,10 @@
-![Domain Scan by CYBERACE for Google Antigravity. Email, HTTPS and DNS security.](assets/banner.webp)
+[![Domain Scan by CYBERACE for Google Antigravity. Visit domainscan.tools](assets/banner.webp)](https://domainscan.tools)
 
 <p align="center">
-  <a href="https://domainscan.tools"><strong>Domain Scan</strong></a> &nbsp; · &nbsp;
-  <a href="#install">Install</a> &nbsp; · &nbsp;
-  <a href="#sample-report">Sample report</a> &nbsp; · &nbsp;
-  <a href="https://domainscan.tools/mcp">Setup guide</a> &nbsp; · &nbsp;
+  <a href="https://domainscan.tools"><strong>domainscan.tools</strong></a> &nbsp; &nbsp;
+  <a href="#install">Install</a> &nbsp; &nbsp;
+  <a href="#sample-report">Sample&nbsp;report</a> &nbsp; &nbsp;
+  <a href="https://domainscan.tools/mcp">Setup&nbsp;guide</a> &nbsp; &nbsp;
   <a href="mailto:support@domainscan.tools">Support</a>
 </p>
 
@@ -64,6 +64,6 @@ A scan sends the hostname and an optional DKIM selector to Domain Scan and count
 
 ---
 
-**Support** · [support@domainscan.tools](mailto:support@domainscan.tools) &nbsp; · &nbsp; [Privacy](https://domainscan.tools/privacy) &nbsp; · &nbsp; [Terms](https://domainscan.tools/terms) &nbsp; · &nbsp; [MIT license](LICENSE)
+**[domainscan.tools](https://domainscan.tools)** &nbsp; · &nbsp; [support@domainscan.tools](mailto:support@domainscan.tools) &nbsp; · &nbsp; [Privacy](https://domainscan.tools/privacy) &nbsp; · &nbsp; [Terms](https://domainscan.tools/terms) &nbsp; · &nbsp; [MIT license](LICENSE)
 
 The MIT license covers the plugin configuration and documentation. The hosted service has its own terms. Domain Scan and its logo belong to CYBERACE LTD. Map data by [Natural Earth](https://www.naturalearthdata.com/).
