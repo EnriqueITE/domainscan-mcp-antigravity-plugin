@@ -1,40 +1,69 @@
-# Domain Scan
+![Domain Scan by CYBERACE for Google Antigravity. Email, HTTPS and DNS security.](assets/banner.webp)
 
-Check a domain you manage from Antigravity. [Domain Scan by CYBERACE](https://domainscan.tools) returns a score out of 100 and findings for individual checks. Ask which issues matter most and how to fix them.
+<p align="center">
+  <a href="https://domainscan.tools"><strong>Domain Scan</strong></a> &nbsp; · &nbsp;
+  <a href="#install">Install</a> &nbsp; · &nbsp;
+  <a href="#sample-report">Sample report</a> &nbsp; · &nbsp;
+  <a href="https://domainscan.tools/mcp">Setup guide</a> &nbsp; · &nbsp;
+  <a href="mailto:support@domainscan.tools">Support</a>
+</p>
 
-| Area | What you can review |
-| --- | --- |
-| Email | SPF, DKIM, DMARC and MTA-STS |
-| HTTPS | Certificate expiry, redirects, HSTS and Content Security Policy |
-| DNS | DNSSEC, CAA and blocklist status |
+Use **Domain Scan** in Google Antigravity to check your domain’s email, HTTPS and DNS settings. Get a score out of 100 and see which issues to fix first. No account or API key required.
 
 ## Install
 
-Run this command in a terminal with the [Antigravity CLI](https://antigravity.google/docs/plugins/) installed.
+Run this command with the [Antigravity CLI](https://antigravity.google/docs/plugins/).
 
 ```sh
 agy plugin install https://github.com/EnriqueITE/domainscan-mcp-antigravity-plugin
-agy plugin list
 ```
 
-For a local installation, run `agy plugin validate --strict .` and `agy plugin install .` from the directory containing `plugin.json`. Start a new conversation and type `/domain-scan`.
+Start a new conversation and type `/domain-scan`. Replace `example.com` with a public domain you own, manage or have explicit permission to check.
 
-## Try it
+> Check example.com once. What should I fix first, and why?
 
-Replace `example.com` with a public domain you own, manage or have explicit permission to check.
+<details>
+<summary>Verify or install locally</summary>
 
-> Check example.com once. Explain the SPF, DKIM and DMARC results and tell me what to fix first.
+Run `agy plugin list` to confirm that `domain-scan` is enabled. For a local installation, run the following commands in the directory containing `plugin.json`.
 
-> Using the same report, explain whether my HTTPS configuration needs attention.
+```sh
+agy plugin validate --strict .
+agy plugin install .
+```
 
-For a specific DKIM selector, include its name in the first request. The service can return a temporary report link. Anyone who has the link can view the report, so keep it private.
+</details>
 
-## Access and data use
+## Sample report
 
-The plugin enables only `scan_domain` over [Streamable HTTP](https://api.domainscan.tools/functions/v1/mcp-server). It requires no account or API key and runs no local scripts or hooks. It cannot change DNS records, enable monitoring or access private account data.
+![Illustrative report for example.com. Score 84 out of 100. TLS certificate expires in 9 days, SPF record present, DNSSEC signed.](assets/report.webp)
 
-Each scan sends the hostname and an optional DKIM selector to Domain Scan. The service records requests for operation and abuse prevention, consumes scan quota, stores results and may notify its administrators. Do not include secrets or personal data. A score summarizes the checks performed and cannot guarantee that a site is secure.
+In this fictional example, the domain scores 84/100. **The TLS certificate expires in nine days.** Check whether automatic renewal is scheduled. Renew it manually if needed, then verify that the site serves the new certificate.
 
-[Setup guide](https://domainscan.tools/mcp) · [Privacy](https://domainscan.tools/privacy) · [Terms](https://domainscan.tools/terms) · [Support](mailto:hello@domainscan.tools)
+For a follow-up, ask Antigravity to reuse the report.
 
-The [MIT license](LICENSE) covers this plugin's configuration and documentation. The hosted service is subject to its own terms. Domain Scan and the logo belong to CYBERACE LTD.
+> Use the same report. Which email checks passed, and which ones still need attention?
+
+## What you can check
+
+| Area | Checks |
+| --- | --- |
+| **Email authentication** | SPF, DKIM, DMARC and MTA-STS |
+| **HTTPS** | Certificate expiry, redirects, HSTS and Content Security Policy |
+| **DNS and reputation** | DNSSEC, CAA records and blocklist status |
+
+If you know your DKIM selector, include it in the first request. The score reflects the checks performed and cannot guarantee that a site is secure.
+
+## Data and permissions
+
+The plugin exposes only `scan_domain` through the [remote MCP server](https://api.domainscan.tools/functions/v1/mcp-server). It runs no local scripts or hooks and cannot edit DNS records, enable monitoring or access private account data.
+
+A scan sends the hostname and an optional DKIM selector to Domain Scan and counts toward your quota. The service stores results, logs requests to prevent abuse and may notify its administrators. Leave secrets and personal data out of requests.
+
+**Keep report links private.** Anyone with a temporary report link can open it until it expires.
+
+---
+
+**Support** · [support@domainscan.tools](mailto:support@domainscan.tools) &nbsp; · &nbsp; [Privacy](https://domainscan.tools/privacy) &nbsp; · &nbsp; [Terms](https://domainscan.tools/terms) &nbsp; · &nbsp; [MIT license](LICENSE)
+
+The MIT license covers the plugin configuration and documentation. The hosted service has its own terms. Domain Scan and its logo belong to CYBERACE LTD. Map data by [Natural Earth](https://www.naturalearthdata.com/).
