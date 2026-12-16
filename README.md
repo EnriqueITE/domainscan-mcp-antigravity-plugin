@@ -1,5 +1,7 @@
 [![Domain Scan by CYBERACE for Google Antigravity. Visit domainscan.tools](assets/banner.webp)](https://domainscan.tools)
 
+<h2 align="center"><a href="https://enriqueite.github.io/domainscan-mcp/">Domain Scan MCP · Interactive guide &amp; demo ↗</a></h2>
+
 <p align="center">
   <a href="https://domainscan.tools"><strong>domainscan.tools</strong></a> &nbsp; &nbsp;
   <a href="#install">Install</a> &nbsp; &nbsp;
