@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "domain-scan",
+  "displayName": "Domain Scan",
+  "version": "1.0.0",
+  "description": "Check your domain’s email authentication, HTTPS and DNS security. Get a score, see which checks failed and learn what to fix first.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Check my domain’s security and show me the three most important fixes.",
+    "Check my domain for SPF, DKIM and DMARC issues.",
+    "Review my domain’s TLS certificate, HTTPS redirects and security headers."
+  ],
+  "author": {
+    "name": "CYBERACE",
+    "url": "https://domainscan.tools"
+  },
+  "homepage": "https://domainscan.tools/mcp",
+  "repository": "https://github.com/EnriqueITE/domainscan-mcp-antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["domain", "security", "dns", "dnssec", "tls", "https", "spf", "dkim", "dmarc"]
+}
